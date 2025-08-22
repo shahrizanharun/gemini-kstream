@@ -1,0 +1,6 @@
+com/example/demo/model/McipdEventAnalysis.class
+com/example/demo/model/McipdEventFormatted.class
+com/example/demo/stream/KStreamProcessor.class
+com/example/demo/model/McipdEvent.class
+com/example/demo/KsqlToKstreamConverterApplication.class
+com/example/demo/model/Payload.class

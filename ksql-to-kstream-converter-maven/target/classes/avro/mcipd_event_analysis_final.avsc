@@ -1,0 +1,17 @@
+{
+  "type": "record",
+  "name": "McipdEventAnalysisFinal",
+  "namespace": "com.example.demo.model",
+  "fields": [
+    { "name": "ID", "type": "long" },
+    { "name": "USERID", "type": "string" },
+    { "name": "EVENTSTART", "type": "string" },
+    { "name": "EVENTEND", "type": "string" },
+    { "name": "ATTEMPTCOUNT", "type": "long" },
+    { "name": "RULEVIOLATION", "type": "string" },
+    { "name": "HTTPCODE", "type": "int" },
+    { "name": "SOURCE", "type": "string" },
+    { "name": "EXTERNALIP", "type": "string" },
+    { "name": "MODULE", "type": "string" }
+  ]
+}
